@@ -1,0 +1,137 @@
+body{
+    margin: 0;
+    background-color: bisque;
+    font-family: "Italianno", cursive;
+    text-shadow: rgb(204, 136, 58) 2px 2px 17px;
+}
+header{
+    top: 0;
+    background-image: linear-gradient(to left, #ab773f, wheat, #ab773f);
+    padding: 20px 20px;
+    color: wheat;
+    box-shadow: black 3px 4px 10px;
+}
+#main{
+    text-indent: 50px;
+}
+h1{
+    text-align: start;
+    font-size: 65px;
+}
+nav{
+    text-align: end;
+    z-index: 8;
+}
+a{
+    margin: 10px;
+    font-size: x-large;
+}
+img{
+    width: 250px;
+    height: 250px;
+    margin: 5px;
+    border: rgb(234, 203, 165), inset, 6px;
+}
+section{
+    text-align: center;
+    margin: 10px;
+}
+article{
+    width: 300px;
+    height: 460px;
+    border: #CD9900, 7.2px, groove;
+    padding: 10px;
+    display: inline-block;
+    margin: 15px;
+    box-shadow: black 3px 4px 10px;
+}
+div{
+    text-align: center;
+    margin: 3px;
+}
+button{
+    width: 120px;
+    height: 40px;
+    background-image: linear-gradient(to right, #e9a24c, rgb(240, 220, 196), #e9a24c);
+    border: #ab773f, 3.5px, outset;
+    font-family: Italianno, cursive;
+    font-size: 25px;
+    color: #9d6400;
+    font-weight:bold;
+
+}
+button:hover{
+    border-style: inset;
+    cursor: pointer;
+}
+#drop{
+    display: none;
+    background-color:  #ab773f;
+    width: 123px;
+    z-index: 10;
+    position: absolute;
+    min-height: 50px;
+    border:#e9a24c ridge 4px;
+    border-collapse: collapse;
+    right: 20px;
+}
+
+#dropper:hover #drop{
+    display: block;
+}
+.navbut{
+    background: none;
+    border: none;
+    color: wheat;
+    margin-right: 10px;
+    text-shadow: rgb(204, 136, 58) 2px 2px 17px;
+}
+.navbut:hover{
+    border: none;
+}
+h5{
+    padding: 1px
+}
+footer{
+    bottom: 0;
+    background-image: linear-gradient(to left, #ab773f, wheat, #ab773f);
+    padding: 20px 20px;
+    box-shadow: black 3px 4px 10px;
+    text-align: center;
+}
+#cartnamefoot{
+    text-align: center;
+    color:#ab773f;
+}
+.othercart{
+    padding: 0px;
+    font-size: 30px;
+}
+.italianno-regular {
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+h3{
+    font-size: 35px;
+    color: #9a5104;
+}
+p{
+    color: #ab773f;
+    font-size: 35px;
+    display: inline-block;
+    font-weight: bolder;
+}
+#smalltotal{
+    color: wheat;
+    font-size: 20px;
+}
+hr{
+    border: wheat solid 1px
+}
+#spec{
+    text-align:end ;
+}
+#spec:hover{
+    cursor: pointer;
+}

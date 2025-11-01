@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubai Chocolate Shop</title>
+    <link rel="icon" type="image/x-icon" href="https://png.pngtree.com/recommend-works/png-clipart/20241210/ourmid/pngtree-slice-dubai-chocolate-pistachio-filling-png-image_14651109.png">
+    <link rel="stylesheet" href="store.css">
+    <script src="store.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1 id="main">Dubai Chocolate Shop</h1>
+        <nav>
+            <button class="navbut" onclick="location.href='store.html'">Home</button>
+            <button class="navbut" onclick="">Contact</button>
+            <button class="navbut" id="dropper" onmouseover="empty()">Cart
+                <div id="drop">
+                    <h5 onclick="clearcart()">Clear Cart</h5>
+                    <hr>
+                    <div id="listing">
+                        
+                    </div><hr>
+                    <h5>Total is $<p id="smalltotal"></p></h5>
+                </div>
+            </button>
+        </nav>
+    </header>
+    <section>
+        <div>
+            <article>
+                <img src="pics/Dubaichocolate.png">
+                <h3>Dubai Chocolate Bar</h3>
+                <button onclick="dbb()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/labubu.png">
+                <h3>Dubai Chocolate Labubu</h3>
+                <button onclick="dbl()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/strawberry.png">
+                <h3>Dubai Chocolate Strawberries</h3>
+                <button onclick="dbs()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/donut.png">
+                <h3>Dubai Chocolate Donut</h3>
+                <button onclick="dbd()">Add to cart</button>
+            </article>            
+        </div>
+        <div>
+            <article>
+                <img src="https://www.oneorganicbrand.com/wp-content/uploads/2025/03/Dubai-Chocolate-Matcha-Recipe.jpg">
+                <h3>Dubai Chocolate Matcha Latte</h3>
+                <button onclick="dbml()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/crepe.png">
+                <h3>Dubai Chocolate Crepe</h3>
+                <button onclick="dbc()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/slime.png">
+                <h3>Dubai Chocolate Slime</h3>
+                <button onclick="dbsl()">Add to cart</button>
+            </article>
+            <article>
+                <img src="pics/shampoop.png">
+                <h3>Dubai Chocolate Shampoo</h3>
+                <button onclick="dbsh()">Add to cart</button>
+            </article>            
+        </div>
+    </section>
+    <br>
+    <br>
+    <footer>
+        <h1 id="cartnamefoot">Cart</h1>
+        <div id="footcart"></div>
+        <div id="totalContainer">
+        <p>Total is $</p><p id="total"></p> 
+        </div>
+        <div id="spec">
+            <h3 onclick="clearcart()">Clear Cart</h3>
+        </div>
+    </footer>
+</body>
+</html>
